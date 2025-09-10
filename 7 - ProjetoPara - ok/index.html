@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Wanderley Lopes Batista">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTRUTURA DE REPETIÇÃO PARA - SOMA MAIS UM</title>
+
+    <!-- Conectando o JS -->
+    <script type="text/javascript" src="repetepara.js" defer></script>
+</head>
+
+<body style="background-color:black; color:white;">
+
+    <h2>REPETIR NÚMERO MAIS UM</h2>
+    <p><u>DIGITAR O NÚMERO:</u></p>
+
+    <!-- Adicionei id="formNumero" para o JS -->
+    <form id="formNumero">
+        <label for="numero">Digite o número:</label>
+        <!-- Corrigido o type -->
+        <input type="text" id="numero" name="numero"><br><br>
+
+        <input type="reset" value="Limpar" name="limpar">
+        <input type="submit" value="Enviar" name="submit">
+    </form>
+
+    <!-- Adicionei a div para mostrar o resultado -->
+    <div id="resultado" style="margin-top:20px;"></div>
+
+</body>
+</html>
